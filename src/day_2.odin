@@ -11,6 +11,7 @@ color_distance :: proc(color1: u8, color2: u8) -> (distance: int, err: Aoc_Error
 	return i < j ? j - i : 6 + j - i, nil
 }
 
+@(private = "file")
 pattern := "roygbv"
 
 @(private = "file")
@@ -78,6 +79,7 @@ program_distance_farthest :: proc(program: string) -> (distance: int, err: Aoc_E
 	return
 }
 
+@(private = "file")
 next_farthest_color :: proc(
 	color_freqs: ^map[u8]int,
 	current_color: u8,

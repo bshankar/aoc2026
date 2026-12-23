@@ -3,6 +3,7 @@ package aoc
 import "core:strconv"
 import "core:strings"
 
+@(private = "file")
 Cond :: proc(a: int, b: int) -> bool
 
 @(private = "file")

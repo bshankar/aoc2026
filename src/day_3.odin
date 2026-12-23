@@ -5,7 +5,7 @@ import "core:fmt"
 @(private = "file")
 HasTree :: Grid(bool)
 
-// @(private = "file")
+@(private = "file")
 load_grid :: proc(lines: []string) -> HasTree {
 	grid := grid_init(bool, len(lines), len(lines[0]))
 
@@ -51,6 +51,7 @@ day_3_part_1 :: proc() -> (result: int, err: Aoc_Error) {
 	return
 }
 
+@(private = "file")
 count_rotated_squares :: proc(grid: ^HasTree) -> (squares: int) {
 	for row in 0 ..< grid.rows {
 		for col in 0 ..< grid.cols {
